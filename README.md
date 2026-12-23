@@ -64,6 +64,9 @@ python cli.py su model               # open project: name, busy, submodels, rule
 python cli.py su results [--json]    # checking results {count, skipped, results}
 python cli.py su rulesets [--json]   # rulesets (--json = full rule tree)
 python cli.py su open PATH           # .smc/.smcx = open project; .ifc = add to project [DISRUPTIVE]
+# BROKEN for .ifc on 26.9 (2026-11-14): openFile passes the IFC to SMC.openModel(name, stream), which parses it
+# as .smc -> "file is corrupted" dialog, open project closed. Use POST /projects/assemble {models, saveAs}
+# (ModelRobot.openModel) until openFile is switched to ModelRobot.openModel(path).
 ```
 
 Built-in REST (port 10876):

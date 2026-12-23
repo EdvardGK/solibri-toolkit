@@ -1,0 +1,7 @@
+com.solibri.saf.plugins.bim360plugin.BIM360Integration
+com.solibri.saf.plugins.msgraphplugin.SharePointIntegration
+com.solibri.saf.plugins.msgraphplugin.OneDriveIntegration
+com.solibri.saf.plugins.trimbleconnectplugin.TrimbleConnectIntegration
+com.solibri.saf.plugins.sapplugin.SapIntegration
+com.solibri.saf.plugins.checkpointplugin.CheckpointIntegration
+com.solibri.saf.core.opencdedocuments.CdeIntegration
